@@ -1,0 +1,21 @@
+[site]
+title = "Tidy"
+url = "https://tidy.srcery.computer/"
+lang = "en"
+description = "Tidy is a native Mac file organizer with a local AI model. Download the experimental beta for Apple silicon; use backed-up test files."
+repo = "https://github.com/xchrisbailey/tidy"
+
+[build]
+out_dir = "public"
+minify = false
+drafts = false
+
+[sitemap]
+enabled = true
+path = "/sitemap.xml"
+
+[robots]
+enabled = true
+sitemap = true
+allow = ["/"]
+disallow = []

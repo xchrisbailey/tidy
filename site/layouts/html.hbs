@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="{{ $site.lang }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f5f0">
+    <title>{{ $page.title }}</title>
+    <marrow:seo />
+    <link rel="icon" type="image/png" href="<marrow:asset src='tidy.png' />">
+    <marrow:style src="style.css" />
+  </head>
+  <body>
+    {{{ $page.content }}}
+  </body>
+</html>
