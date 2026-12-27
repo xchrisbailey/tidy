@@ -2,4 +2,4 @@
 .swiftpm/
 .DS_Store
 site/public/
-site/.marrow/
+site/.rubric/
